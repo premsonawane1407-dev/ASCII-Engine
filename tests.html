@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>ASCII Engine — browser tests</title>
+    <style>
+      body { margin: 16px; background: #0b0b0d; color: #d8d6d2; font: 13px/1.5 ui-monospace, Menlo, Consolas, monospace; }
+      h1 { font-size: 15px; margin: 0 0 4px; }
+      #summary { margin: 8px 0 12px; font-weight: 700; }
+      .row { display: flex; gap: 8px; }
+      .ok { color: #7fbf8f; }
+      .bad { color: #ff6b7d; }
+      .skip { color: #d9a441; }
+      .err { color: #ff9aa6; margin-left: 24px; white-space: pre-wrap; }
+      .dim { color: #7c7a80; }
+    </style>
+  </head>
+  <body>
+    <h1>ASCII Engine — browser tests</h1>
+    <div class="dim">Runs the real engine (WebGL, canvas, media decoding, encoders). Add <code>?filter=export</code> to run a subset.</div>
+    <div id="summary">running…</div>
+    <div id="out"></div>
+    <script type="module" src="/tests/browser/run.ts"></script>
+  </body>
+</html>

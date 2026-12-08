@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>ASCII Engine lab</title>
+    <style>
+      html, body { margin: 0; height: 100%; background: #111; color: #ddd; font: 12px/1.4 ui-monospace, monospace; }
+      body { display: grid; grid-template-rows: 1fr auto; }
+      #stage { display: grid; place-items: center; overflow: hidden; min-height: 0; background: repeating-conic-gradient(#1b1b1d 0% 25%, #151517 0% 50%) 50% / 24px 24px; }
+      canvas { max-width: 100%; max-height: 100%; object-fit: contain; }
+      #log { padding: 6px 10px; white-space: pre-wrap; background: #000; max-height: 18vh; overflow: auto; }
+    </style>
+  </head>
+  <body>
+    <div id="stage"><canvas id="c"></canvas></div>
+    <div id="log"></div>
+    <script type="module" src="/src/lab/lab.ts"></script>
+  </body>
+</html>

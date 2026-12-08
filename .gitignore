@@ -1,0 +1,21 @@
+node_modules/
+dist/
+coverage/
+.vite/
+.vitest/
+*.tsbuildinfo
+test-results/
+.DS_Store
+Thumbs.db
+
+# Per-machine editor settings (the shared .claude/launch.json is kept)
+.claude/settings.local.json
+
+# Research inputs, not part of the product or the build: other people's code and pictures kept for reference only
+# (see LICENSES.md). Left out of the repository so third-party material is not republished.
+refimages/
+React Bits Components/
+Web Assets/
+
+prompt1.txt
+dedicated ASCII Animation Engine.txt
